@@ -1,5 +1,5 @@
 <div align="center">
-<img src="zdlogo.png" style="width:140px;height:80px">
+<img src="zdlogo.png" style="width:150px;height:80px">
 
 # Z A R E D A R K
     
