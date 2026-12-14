@@ -1,4 +1,5 @@
 <div align="center">
+<img src="zdlogo.png" style="width:140px;height:80px">
 
 # Z A R E D A R K
     
@@ -10,7 +11,7 @@
 
 ## 💫 Sobre mí:
 <em>
-Desarrollo aplicaciones de mi agrado, principalmente programas para automatizar tareas, y que estas les lleguen a servir a otros desarrolladores.
+Desarrollo aplicaciones de mi agrado, principalmente programas para automatizar tareas, y que éstas les lleguen a servir a otros desarrolladores.
 </em>
 
 ## 💻 Tecnologías que uso:
