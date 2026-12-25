@@ -3,7 +3,7 @@
 
 # Z A R E D A R K
     
-<h3>Técnico en Informática</h3>
+<h3>Desarrollador de Software</h3>
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/zaredark_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ZareDark)
 
